@@ -1,0 +1,213 @@
+backend:
+  name: github
+  repo: mazurmenditedin/mazurmenditedin.github.io
+  branch: main
+  base_url: https://maria-cms-auth.mazurmenditedin.workers.dev
+  auth_endpoint: auth
+locale: es
+media_folder: media
+public_folder: /media
+collections:
+- name: website
+  label: Mi web
+  files:
+  - name: content
+    label: Contenidos de la web
+    file: content.json
+    format: json
+    fields:
+    - label: Textos
+      name: texts
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Título
+        name: title
+        widget: string
+      - label: Fecha y contexto
+        name: meta
+        widget: string
+      - label: Descripción
+        name: description
+        widget: text
+        required: false
+      - label: Enlace externo
+        name: link
+        widget: string
+        required: false
+      - label: Imagen
+        name: image
+        widget: image
+        required: false
+      - label: Texto completo (opcional)
+        name: body
+        widget: markdown
+        required: false
+    - label: Participaciones públicas
+      name: talks
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Título
+        name: title
+        widget: string
+      - label: Fecha y contexto
+        name: meta
+        widget: string
+      - label: Descripción
+        name: description
+        widget: text
+        required: false
+      - label: Enlace externo
+        name: link
+        widget: string
+        required: false
+      - label: Imagen
+        name: image
+        widget: image
+        required: false
+      - label: Texto completo (opcional)
+        name: body
+        widget: markdown
+        required: false
+    - label: Exposiciones del Círculo
+      name: exhibitions
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Título
+        name: title
+        widget: string
+      - label: Fecha y contexto
+        name: meta
+        widget: string
+      - label: Descripción
+        name: description
+        widget: text
+        required: false
+      - label: Enlace externo
+        name: link
+        widget: string
+        required: false
+      - label: Imagen
+        name: image
+        widget: image
+        required: false
+      - label: Texto completo (opcional)
+        name: body
+        widget: markdown
+        required: false
+    - label: Actividades del Círculo
+      name: programs
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Título
+        name: title
+        widget: string
+      - label: Fecha y contexto
+        name: meta
+        widget: string
+      - label: Descripción
+        name: description
+        widget: text
+        required: false
+      - label: Enlace externo
+        name: link
+        widget: string
+        required: false
+      - label: Imagen
+        name: image
+        widget: image
+        required: false
+      - label: Texto completo (opcional)
+        name: body
+        widget: markdown
+        required: false
+    - label: Museo Reina Sofía
+      name: museum
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Título
+        name: title
+        widget: string
+      - label: Fecha y contexto
+        name: meta
+        widget: string
+      - label: Descripción
+        name: description
+        widget: text
+        required: false
+      - label: Enlace externo
+        name: link
+        widget: string
+        required: false
+      - label: Imagen
+        name: image
+        widget: image
+        required: false
+      - label: Texto completo (opcional)
+        name: body
+        widget: markdown
+        required: false
+    - label: Descripción institucional 1
+      name: institution0
+      widget: text
+    - label: Descripción institucional 2
+      name: institution1
+      widget: text
+    - label: Descripción institucional 3
+      name: institution2
+      widget: text
+    - label: Título investigación 1
+      name: researchTitle0
+      widget: string
+    - label: Investigación 1 · Contexto
+      name: research0p0
+      widget: text
+    - label: Investigación 1 · Sinopsis 1
+      name: research0p1
+      widget: text
+    - label: Investigación 1 · Sinopsis 2
+      name: research0p2
+      widget: text
+    - label: Investigación 1 · Conclusiones 1
+      name: research0p3
+      widget: text
+    - label: Investigación 1 · Conclusiones 2
+      name: research0p4
+      widget: text
+    - label: Título investigación 2
+      name: researchTitle1
+      widget: string
+    - label: Investigación 2 · Contexto
+      name: research1p0
+      widget: text
+    - label: Investigación 2 · Sinopsis 1
+      name: research1p1
+      widget: text
+    - label: Investigación 2 · Sinopsis 2
+      name: research1p2
+      widget: text
+    - label: Investigación 2 · Conclusiones 1
+      name: research1p3
+      widget: text
+    - label: Investigación 2 · Conclusiones 2
+      name: research1p4
+      widget: text
+    - label: Presentación biográfica
+      name: bioTitle
+      widget: string
+    - label: Biografía
+      name: bio
+      widget: text
+    - label: Currículum
+      name: cv
+      widget: text
+    - label: Presentación de portada
+      name: intro
+      widget: text
+    - label: Título exacto del texto destacado
+      name: featured
+      widget: string

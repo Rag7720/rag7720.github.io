@@ -1,0 +1,184 @@
+{
+  "texts": [
+    {
+      "title": "Aburrirse bien: micropolíticas urbanas y culturales contra la homogeneidad",
+      "meta": "EXIT Media · 17.07.2025",
+      "description": "Una reflexión sobre la homogeneización de la experiencia urbana y cultural.",
+      "link": "https://exitmedia.net/brotes-verdes/aburrirse-bien-micropoliticas-urbanas/",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Una oda íntima al rearme cultural",
+      "meta": "EXIT Media · 24.04.2025",
+      "description": "El papel del arte ante el miedo y las crisis contemporáneas.",
+      "link": "https://exitmedia.net/brotes-verdes/oda-intima-al-rearme-cultural/",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Hacia una cultura radical. Repensando el poder, la inclusión y la diversidad",
+      "meta": "EXIT Media · 30.01.2025",
+      "description": "Derechos culturales, diversidad, inclusión y poder.",
+      "link": "https://exitmedia.net/brotes-verdes/hacia-una-cultura-radical/",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Estamos mal, muy mal con el tiempo",
+      "meta": "EXIT Media · 24.10.2024",
+      "description": "Una aproximación a la experiencia del tiempo.",
+      "link": "https://exitmedia.net/brotes-verdes/estamos-mal-muy-mal-con-el-tiempo/",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Hito Steyerl: reflexiones sobre el arte en la era digital",
+      "meta": "EXIT Media · Entrevista · 2024",
+      "description": "Conversación sobre arte y cultura visual digital.",
+      "link": "https://exitmedia.net/author/maria-azurmendi-tedin/",
+      "image": "",
+      "body": ""
+    }
+  ],
+  "talks": [
+    {
+      "title": "Present Continuous",
+      "meta": "24.03.2026 · Porto Design Biennale",
+      "description": "Presentación del Refugio Climático en conversación con Christian Haas y Pedro Cerisola sobre diseño, territorio y acción pública.",
+      "link": "#porto",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "El yoga, la guerra y la política",
+      "meta": "21.09.2025 · Moderación",
+      "description": "Con Raquel Ferrández, sobre espiritualidad y política.",
+      "link": "https://festivaldelasideas.es/participante/maria-azurmendi/",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Darse el gusto",
+      "meta": "20.09.2025 · Moderación",
+      "description": "Con Diego Guerrero y Claudia Polo Barrachina, sobre alimentación, placer y territorio.",
+      "link": "",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Tomarse un respiro",
+      "meta": "19.09.2025 · Moderación",
+      "description": "Conversación con Nazareth Castellanos sobre cuerpo y atención.",
+      "link": "",
+      "image": "",
+      "body": ""
+    }
+  ],
+  "exhibitions": [
+    {
+      "title": "La lechuza de Minerva",
+      "meta": "04.03–10.05.2026",
+      "description": "Desarrollo de contenidos digitales para la presentación de la exposición y su contexto.",
+      "link": "",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "¡Aquí hay petróleo!",
+      "meta": "07.11.2025–08.02.2026",
+      "description": "Comunicación digital de una exposición que permite abordar las relaciones entre cultura y crisis medioambiental.",
+      "link": "",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Somos raíces. Santiago Yahuarcani y Nereyda López",
+      "meta": "13.06–14.09.2025",
+      "description": "Presentación digital del trabajo de ambos artistas y del proyecto expositivo.",
+      "link": "",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Susurros conectivos: Centro de documentación vibrátil",
+      "meta": "Exposición",
+      "description": "Desarrollo de contenidos para presentar el proyecto y su dimensión documental.",
+      "link": "",
+      "image": "",
+      "body": ""
+    }
+  ],
+  "programs": [
+    {
+      "title": "Festival Solarpunk. Abundancia o barbarie",
+      "meta": "20–22.11.2026",
+      "description": "Comunicación digital de un encuentro dedicado a imaginar futuros ecosociales y alternativas a la crisis climática.",
+      "link": "",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Refugio Climático",
+      "meta": "Investigación y sensibilización ambiental",
+      "description": "Comunicación de un proyecto que explora el papel de las instituciones culturales como espacios de cuidado, encuentro y adaptación urbana ante el calor.",
+      "link": "",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Programas para familias",
+      "meta": "Actividades públicas",
+      "description": "Desarrollo de contenidos culturales dirigidos a distintos públicos, incluidos los programas familiares.",
+      "link": "",
+      "image": "",
+      "body": ""
+    }
+  ],
+  "museum": [
+    {
+      "title": "Mirar de cerca. Editatona de mujeres creadoras",
+      "meta": "25.03.2023 · Coorganización",
+      "description": "Taller para reducir la brecha de género en Wikipedia y ampliar contenidos sobre creadoras.",
+      "link": "https://www.museoreinasofia.es/actividad/mirar-cerca-editatona",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Historia del barrio de Lavapiés en Wikipedia",
+      "meta": "22.04.2023 · Coorganización",
+      "description": "Construcción colaborativa de un archivo abierto de historias locales con asociaciones vecinales.",
+      "link": "https://www.museoreinasofia.es/actividad/historia-barrio-lavapies-wikipedia",
+      "image": "",
+      "body": ""
+    },
+    {
+      "title": "Voces de Lavapiés",
+      "meta": "Nodo Wikipedia",
+      "description": "Taller de Lingua Libre para crear un archivo sonoro de voces y acentos del barrio.",
+      "link": "",
+      "image": "",
+      "body": ""
+    }
+  ],
+  "institution0": "Desde 2023 formo parte del equipo de comunicación del Círculo de Bellas Artes, donde trabajo en la coordinación de contenidos y desarrollo web y participo en las campañas de comunicación digital de exposiciones, festivales y programas culturales. Esta selección recoge trabajos realizados en equipo.",
+  "institution1": "Desarrollo editorial y digital del festival y apoyo a la programación. Las intervenciones públicas se recogen en el apartado de participaciones.",
+  "institution2": "Apoyo a la investigación y coordinación de programas de conocimiento abierto en el Nodo Wikipedia de Tejidos Conjuntivos.",
+  "researchTitle0": "Imaginación y afectos en la protesta. Una aproximación al legado simbólico del Nunca Máis.",
+  "research0p0": "Máster en Historia del Arte Contemporáneo y Cultura Visual · Tutora: Noemi de Haro García",
+  "research0p1": "La investigación examina cómo Nunca Máis pasó de ser una reacción al desastre del Prestige a constituirse en un símbolo de resistencia cívica frente a la negligencia gubernamental. Analiza la imaginación y los afectos como fuerzas que intervienen en la construcción de una identidad colectiva y en la continuidad de la protesta.",
+  "research0p2": "El recorrido aborda las narrativas políticas de los desastres ambientales, la movilización ciudadana y la tecnopolítica, la resignificación de imaginarios populares, la semiótica de la protesta y la producción artística y cultural como formas de disputar el discurso dominante.",
+  "research0p3": "La reapropiación de símbolos populares permitió reunir actores diversos bajo una identidad reconocible y comunicar sus demandas a públicos más amplios. La indignación, la tristeza y la solidaridad actuaron como motores de la movilización y del sentido de pertenencia. Las imágenes adquirieron su potencia política a través del uso que hizo de ellas la sociedad civil, como ocurre con las imágenes satelitales del vertido.",
+  "research0p4": "La convergencia de cultura, creatividad y acción colectiva permite pensar la protesta como práctica democrática que trasciende el momento de la catástrofe y deja un legado intergeneracional. El trabajo relaciona esta experiencia con una concepción radical de la democracia basada en la pluralidad y el debate público.",
+  "researchTitle1": "El existencialismo en la literatura gallega. Un análisis filosófico.",
+  "research1p0": "Grado en Filosofía",
+  "research1p1": "El trabajo estudia la recepción del existencialismo en la Nova Narrativa Galega en el contexto de la posguerra, el exilio y la censura franquista. Examina cómo la renovación literaria contribuyó a construir una identidad gallega contemporánea y a reivindicar la lengua como vehículo de pensamiento.",
+  "research1p2": "El análisis se articula a través de cinco obras: Arrabaldo do Norte, de Xosé Luis Méndez Ferrín; O camiño de Abaixo, de Xohán Casal; Cara a Times Square, de Camilo Gonsar; Vento Ferido, de Carlos Casares; y A orella no buraco, de María Xosé Queizán. Se estudian el pesimismo, la angustia, el absurdo, la existencia como proyecto arrojado y el destino trágico del individuo.",
+  "research1p3": "La adhesión al existencialismo no fue exclusivamente una conexión con las corrientes europeas, sino una respuesta a la falta de reconocimiento de la identidad gallega. El simbolismo, el objetalismo y las preocupaciones universales permitieron elaborar una crítica indirecta de la represión y sortear la censura.",
+  "research1p4": "El caso de la traducción de Da esencia da verdade de Heidegger evidencia las dificultades para reconocer el gallego como lengua de reflexión filosófica. La investigación concluye que la Nova Narrativa Galega contribuyó a renovar la literatura y a la construcción identitaria de los intelectuales gallegos.",
+  "bioTitle": "Graduada en Filosofía y especializada en Historia del Arte Contemporáneo y Cultura Visual.",
+  "bio": "Trabajo en comunicación cultural, desarrollo web y contenidos digitales en el Círculo de Bellas Artes y el Festival de las Ideas.",
+  "cv": "María\nAzurmendi                                                          mazurmenditedin@gmail.com\n                                                                   \n\n\nEDUCACIÓN                                                          IDIOMAS\nMÁSTER EN HISTORIA DEL ARTE CONTEMPORÁNEO Y                        Español: nativo\nCULTURA VISUAL                                                     Gallego: nativo\nUAM, UCM y Museo Reina Sofía                                       Inglés: B2\n2022–2024\n                                                                   Portugués: nivel básico\nTrabajo Fin de Máster: Lenguaje, subjetividad y protesta: el\nlegado simbólico del movimiento Nunca Máis tras el\ndesastre del Prestige.\n                                                                   HERRAMIENTAS\n                                                                   WordPress, Mailchimp, Metricool,\nGRADO EN FILOSOFÍA\nUniversidad Autónoma de Madrid                                     Google Analytics, Adobe Creative\n2018–2022                                                          Cloud, Canva, Vizard, ChatGPT,\nTrabajo Fin de Grado: El existencialismo en la literatura          Perplexity, NotebookLM, edición y\ngallega: una aproximación filosófica.                              automatización de contenidos\nCERTIFICADO EN DIRECCIÓN CREATIVA                                  +\nCentral Saint Martins · University of the Arts London, UK\n2019                                                               Carnet de conducir B\n                                                                   Disponibilidad para traslado y\n                                                                   residencia en León\n\n\nEXPERIENCIA PROFESIONAL\nCOORDINADORA DE DESARROLLO WEB Y CONTENIDOS\nCírculo de Bellas Artes, Madrid\n2023 – actualidad\nCoordinación y desarrollo de contenidos digitales para la web institucional del Círculo de Bellas Artes,\nen colaboración con los equipos de programación, investigación y actividades públicas.\n\nPrincipales responsabilidades:\nInvestigación de modelos editoriales y narrativos desarrollados por otras instituciones culturales.\nDesarrollo de formatos digitales para presentar exposiciones, debates y programas de investigación.\nAsesoramiento a los equipos de programación en estructuras editoriales y narrativas digitales.\nParticipación en las estrategias de comunicación digital y en el desarrollo de contenidos culturales.\n\nEntre los proyectos en los que he trabajado se encuentran:\nExposiciones como Aquí hay petróleo, La lechuza de Minerva, Susurros conectivos: Centro de\ndocumentación vibrátil y Somos raíces, de Santiago Yahuarcani y Nereyda López.\nProyectos de investigación y sensibilización medioambiental como el Refugio Climático.\nProgramas para familias y actividades culturales dirigidas a distintos públicos.\n\n\nCONTENIDOS DIGITALES Y APOYO A PROGRAMACIÓN\nFestival de las Ideas, Madrid\n2024 – actualidad\nDesarrollo de contenidos digitales y editoriales para el Festival de las Ideas. Participación también en\nsu programa público, moderando conversaciones en torno a los cruces entre filosofía, cultura y\nalgunos de los principales debates contemporáneos.\n\n\nDEPARTAMENTO DE ACTIVIDADES PÚBLICAS\nMuseo Nacional Centro de Arte Reina Sofía, Madrid\n2022 – 2023\nApoyo a la investigación y coordinación de programas que vinculaban los archivos del museo con\nplataformas de conocimiento colaborativo y talleres abiertos al público.\n\fPROYECTOS DE INVESTIGACIÓN\nIMAGINARIOS MEDIOAMBIENTALES Y AFECTO POLÍTICO\nProyecto de investigación de Máster\n2022 – 2024\nInvestigación sobre las dimensiones simbólicas y afectivas del desastre del Prestige y del\nmovimiento Nunca Máis, centrada en el papel de la cultura visual, las emociones colectivas y los\nrelatos en la construcción de respuestas políticas ante una crisis medioambiental.\n\nCONOCIMIENTO ABIERTO Y ARCHIVOS CULTURALES — MUSEO REINA SOFÍA\nNodo Wikipedia / Programa Tejidos Conjuntivos\n2022 – 2023\nParticipación en el Nodo Wikipedia del programa Tejidos Conjuntivos del Museo Reina Sofía, centrado\nen metodologías colaborativas entre instituciones culturales y plataformas de conocimiento abierto.\n\nEntre los proyectos desarrollados:\nEditatona Mujeres Creadoras. Taller dedicado a reducir la brecha de género en Wikipedia mediante\nla creación y ampliación de contenidos sobre mujeres artistas y otras figuras de la cultura.\n\nHistoria del barrio de Lavapiés en Wikipedia. Taller desarrollado con asociaciones vecinales para\nconstruir un archivo abierto de historias locales.\n\nVoces de Lavapiés. Taller de Lingua Libre para crear un archivo sonoro colaborativo de voces y\nacentos del barrio.\n\n\nCONFERENCIAS Y PARTICIPACIÓN PÚBLICA\nPORTO DESIGN BIENNALE\nESAD — Escola Superior de Artes e Design, Porto\n2026\nParticipación en Present Continuous, programa de la Porto Design Biennale desarrollado en el marco\nde la ESAD Open Week y en diálogo con la Bienal Iberoamericana de Diseño (BID). Presentación del\nRefugio Climático del Círculo de Bellas Artes en una conversación junto a Christian Haas y Pedro\nCerisola sobre diseño, territorio y acción pública. La ponencia abordó el papel de las instituciones\nculturales ante la crisis climática y su capacidad para funcionar como infraestructuras de cuidado,\nencuentro y adaptación urbana, así como la posibilidad de impulsar una futura red de refugios\nclimáticos culturales.\n\nFESTIVAL DE LAS IDEAS\nMadrid\n2025\nParticipación en varias sesiones del programa público del Festival, formando parte de\nconversaciones interdisciplinares sobre algunos de los debates culturales contemporáneos. Las\nsesiones abordaron cuestiones como el cuerpo y la atención, en diálogo con la neurocientífica\nNazareth Castellanos; las relaciones entre espiritualidad, política y vida contemporánea; y la\nalimentación, el placer y el territorio como prácticas culturales.\n\n\nPUBLICACIONES\nAUTORA — EXIT MEDIA\n2024 - 2025\nColaboración con EXIT Media, publicación especializada en fotografía y cultura visual\ncontemporánea, con textos sobre arte, imaginarios culturales y las relaciones entre práctica artística,\npensamiento político y ecología.\n\nSelección de artículos:\nUna oda íntima al rearme cultural (2025)\nAburrirse bien: micropolíticas urbanas y culturales contra la homogeneidad (2025)\nHito Steyerl: reflexiones sobre el arte en la era digital - Entrevista (2024)\n\f",
+  "intro": "Graduada en Filosofía y especializada en Historia del Arte Contemporáneo y Cultura Visual.",
+  "featured": "Aburrirse bien: micropolíticas urbanas y culturales contra la homogeneidad"
+}
