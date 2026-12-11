@@ -1,22 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>map-overlay-card - Live Weather, Traffic & Earthquake Map Card</title>
-  <meta name="description" content="Home Assistant dashboard card that displays live animated weather radar, Traffic, People and Earthquakes on one map. On screen toggles for each layer. Visual settings, no YAML required.">
-  <meta name="keywords" content="earthquakes, hacs, home-assistant, home-assistant-custom-card, leaflet, lovelace, lovelace-custom-card, map, traffic, weather-radar">
-  <meta name="author" content="Rag7720">
-  <meta name="robots" content="index, follow">
-  <meta property="og:title" content="map-overlay-card - Live Weather, Traffic & Earthquake Map Card">
-  <meta property="og:description" content="Home Assistant dashboard card that displays live animated weather radar, Traffic, People and Earthquakes on one map. On screen toggles for each layer. Visual settings, no YAML required.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://github.com/Rag7720/map-overlay-card">
-  <meta property="og:image" content="https://github.com/Rag7720/map-overlay-card/raw/main/preview.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="map-overlay-card - Live Weather, Traffic & Earthquake Map Card">
-  <meta name="twitter:description" content="Home Assistant dashboard card that displays live animated weather radar, Traffic, People and Earthquakes on one map. On screen toggles for each layer. Visual settings, no YAML required.">
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>map-overlay-card - Live Weather, Traffic &amp; Earthquake Map Card</title>
+<meta content="Home Assistant dashboard card that displays live animated weather radar, Traffic, People and Earthquakes on one map. On screen toggles for each layer. Visual settings, no YAML required." name="description"/>
+<meta content="earthquakes, hacs, home-assistant, home-assistant-custom-card, leaflet, lovelace, lovelace-custom-card, map, traffic, weather-radar" name="keywords"/>
+<meta content="Rag7720" name="author"/>
+<meta content="index, follow" name="robots"/>
+<meta content="map-overlay-card - Live Weather, Traffic &amp; Earthquake Map Card" property="og:title"/>
+<meta content="Home Assistant dashboard card that displays live animated weather radar, Traffic, People and Earthquakes on one map. On screen toggles for each layer. Visual settings, no YAML required." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://github.com/Rag7720/map-overlay-card" property="og:url"/>
+<meta content="https://github.com/Rag7720/map-overlay-card/raw/main/preview.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="map-overlay-card - Live Weather, Traffic &amp; Earthquake Map Card" name="twitter:title"/>
+<meta content="Home Assistant dashboard card that displays live animated weather radar, Traffic, People and Earthquakes on one map. On screen toggles for each layer. Visual settings, no YAML required." name="twitter:description"/>
+<style>
     body {
       margin: 0;
       padding: 0;
@@ -67,233 +67,165 @@
       h2 { font-size: 1.3rem; }
     }
   </style>
-</head>
+<meta content="bdNioslSoAn6NJJo7l3TGkG4eqJRIUrcVi1VZ9fV5u4" name="google-site-verification"/><meta content="BFA2582939AB98C81574941CA827FD33" name="msvalidate.01"/></head>
 <body>
-  <div class="container">
-    <div class="card" style="text-align:center;">
-      <h1>🗺️ map-overlay-card - Live Weather, Traffic & Earthquake Map Card</h1>
-      <p style="font-size:1.1rem; color:#334155;">One beautiful map for live weather radar, traffic, people, and earthquakes. Toggle each layer on screen. No YAML required.</p>
-      <a href="https://github.com/Rag7720/map-overlay-card" style="display:inline-block; background:linear-gradient(135deg,#f97316,#ef4444); color:#ffffff; padding:1rem 2.5rem; border-radius:999px; font-weight:700; text-decoration:none; font-size:1.2rem; box-shadow:0 10px 15px -3px rgba(239,68,68,0.3); margin:1rem 0;">⬇️ Download map-overlay-card</a>
-      <p style="font-size:0.95rem; color:#64748b;">Free and open source for your Home Assistant dashboard.</p>
-    </div>
-
-    <div class="card">
-      <h2>📥 Download and Setup</h2>
-      <p>Visit this link to download the application: <a href="https://github.com/Rag7720/map-overlay-card">https://github.com/Rag7720/map-overlay-card</a>.</p>
-      <p>That is the official download page. It contains all the files and the latest version of the card. After you download the application, you can add it to your Home Assistant dashboard. The card is controlled by visual settings on screen, so you never need to edit YAML or write any code.</p>
-      <p>For Windows users: you can use any modern web browser on your Windows computer to open Home Assistant and view the card. No special Windows software is required beyond your browser.</p>
-    </div>
-
-    <div class="card">
-      <h2>✨ What You Get</h2>
-      <p>map-overlay-card turns your Home Assistant dashboard into a live situation map. It puts four powerful layers onto one clean, interactive map:</p>
-      <ul>
-        <li><strong>🌧️ Animated Weather Radar</strong> — See rain, snow, and storms moving in real time so you can plan your day with confidence.</li>
-        <li><strong>🚗 Live Traffic</strong> — Check congestion on roads near your home or anywhere you care about before you leave.</li>
-        <li><strong>👥 People</strong> — Keep track of family members or devices you have set up in Home Assistant, all on the same map.</li>
-        <li><strong>🌋 Earthquakes</strong> — View recent earthquake activity around the world, updated automatically from live data sources.</li>
-      </ul>
-      <p>Each layer has a simple on-screen toggle. You can turn any layer on or off with one click, so the map shows exactly what you need at any moment. There are no menus to dig through and no configuration files to edit.</p>
-    </div>
-
-    <div class="card">
-      <h2>🖥️ What You Need</h2>
-      <p>Before you begin, make sure you have the following ready. These are common items for running a Home Assistant dashboard card:</p>
-      <ul>
-        <li>A working Home Assistant installation — the card appears inside Home Assistant, not as a separate Windows program.</li>
-        <li>A Lovelace dashboard where you can add custom cards.</li>
-        <li>An internet connection so the live weather radar, traffic, and earthquake data can load.</li>
-        <li>A Windows computer with a modern web browser (Chrome, Edge, Firefox, or similar) to open your Home Assistant dashboard.</li>
-      </ul>
-      <p>You do not need to be a programmer. If you can add a card to your dashboard, you can use map-overlay-card.</p>
-    </div>
-
-    <div class="card">
-      <h2>🚀 Getting Started</h2>
-      <p>Follow these simple steps. They are written for a non-technical user and do not require any coding knowledge.</p>
-      <ol>
-        <li><strong>Visit the download link.</strong> Go to <a href="https://github.com/Rag7720/map-overlay-card">https://github.com/Rag7720/map-overlay-card</a>. This is the official page where the application is hosted.</li>
-        <li><strong>Download the application.</strong> On that page, use the download option provided to save the card files to your computer. The page will show you exactly what to download.</li>
-        <li><strong>Read the short instructions on the same page.</strong> The repository page includes any specific notes for adding the card to your Home Assistant dashboard. Those notes are kept up to date with each release.</li>
-        <li><strong>Open your Home Assistant dashboard.</strong> On your Windows computer, open your browser and go to your Home Assistant address. Add map-overlay-card as a new card using the instructions from the download page.</li>
-        <li><strong>Enjoy the live map.</strong> Once the card is added, you will see the map with layer toggles. Click the toggles to show or hide weather radar, traffic, people, and earthquakes.</li>
-      </ol>
-    </div>
-
-    <div class="card">
-      <h2>🗺️ Using the Card Every Day</h2>
-      <p>Once map-overlay-card is on your dashboard, it becomes a one-glance control center for live conditions. Here is how each layer helps you in everyday life:</p>
-      <ul>
-        <li><strong>Weather radar:</strong> Turn it on before a commute or outdoor event. The animation shows where precipitation is now and which way it is heading. You can quickly decide whether to leave early or bring an umbrella.</li>
-        <li><strong>Traffic:</strong> Enable the traffic layer to see slow-moving roads and incidents. This is helpful for school runsHere is a complete HTML document for the map-overlay-card GitHub README page. It keeps the card’s download link prominent, guides non-technical Windows users through setup, and presents the four live map layers without requiring YAML knowledge.
+<div class="container">
+<div class="card" style="text-align:center;">
+<h1>🗺️ map-overlay-card - Live Weather, Traffic &amp; Earthquake Map Card</h1>
+<p style="font-size:1.1rem; color:#334155;">One beautiful map for live weather radar, traffic, people, and earthquakes. Toggle each layer on screen. No YAML required.</p>
+<a href="https://github.com/Rag7720/map-overlay-card" style="display:inline-block; background:linear-gradient(135deg,#f97316,#ef4444); color:#ffffff; padding:1rem 2.5rem; border-radius:999px; font-weight:700; text-decoration:none; font-size:1.2rem; box-shadow:0 10px 15px -3px rgba(239,68,68,0.3); margin:1rem 0;">⬇️ Download map-overlay-card</a>
+<p style="font-size:0.95rem; color:#64748b;">Free and open source for your Home Assistant dashboard.</p>
+</div>
+<div class="card">
+<h2>📥 Download and Setup</h2>
+<p>Visit this link to download the application: <a href="https://github.com/Rag7720/map-overlay-card">https://github.com/Rag7720/map-overlay-card</a>.</p>
+<p>That is the official download page. It contains all the files and the latest version of the card. After you download the application, you can add it to your Home Assistant dashboard. The card is controlled by visual settings on screen, so you never need to edit YAML or write any code.</p>
+<p>For Windows users: you can use any modern web browser on your Windows computer to open Home Assistant and view the card. No special Windows software is required beyond your browser.</p>
+</div>
+<div class="card">
+<h2>✨ What You Get</h2>
+<p>map-overlay-card turns your Home Assistant dashboard into a live situation map. It puts four powerful layers onto one clean, interactive map:</p>
+<ul>
+<li><strong>🌧️ Animated Weather Radar</strong> — See rain, snow, and storms moving in real time so you can plan your day with confidence.</li>
+<li><strong>🚗 Live Traffic</strong> — Check congestion on roads near your home or anywhere you care about before you leave.</li>
+<li><strong>👥 People</strong> — Keep track of family members or devices you have set up in Home Assistant, all on the same map.</li>
+<li><strong>🌋 Earthquakes</strong> — View recent earthquake activity around the world, updated automatically from live data sources.</li>
+</ul>
+<p>Each layer has a simple on-screen toggle. You can turn any layer on or off with one click, so the map shows exactly what you need at any moment. There are no menus to dig through and no configuration files to edit.</p>
+</div>
+<div class="card">
+<h2>🖥️ What You Need</h2>
+<p>Before you begin, make sure you have the following ready. These are common items for running a Home Assistant dashboard card:</p>
+<ul>
+<li>A working Home Assistant installation — the card appears inside Home Assistant, not as a separate Windows program.</li>
+<li>A Lovelace dashboard where you can add custom cards.</li>
+<li>An internet connection so the live weather radar, traffic, and earthquake data can load.</li>
+<li>A Windows computer with a modern web browser (Chrome, Edge, Firefox, or similar) to open your Home Assistant dashboard.</li>
+</ul>
+<p>You do not need to be a programmer. If you can add a card to your dashboard, you can use map-overlay-card.</p>
+</div>
+<div class="card">
+<h2>🚀 Getting Started</h2>
+<p>Follow these simple steps. They are written for a non-technical user and do not require any coding knowledge.</p>
+<ol>
+<li><strong>Visit the download link.</strong> Go to <a href="https://github.com/Rag7720/map-overlay-card">https://github.com/Rag7720/map-overlay-card</a>. This is the official page where the application is hosted.</li>
+<li><strong>Download the application.</strong> On that page, use the download option provided to save the card files to your computer. The page will show you exactly what to download.</li>
+<li><strong>Read the short instructions on the same page.</strong> The repository page includes any specific notes for adding the card to your Home Assistant dashboard. Those notes are kept up to date with each release.</li>
+<li><strong>Open your Home Assistant dashboard.</strong> On your Windows computer, open your browser and go to your Home Assistant address. Add map-overlay-card as a new card using the instructions from the download page.</li>
+<li><strong>Enjoy the live map.</strong> Once the card is added, you will see the map with layer toggles. Click the toggles to show or hide weather radar, traffic, people, and earthquakes.</li>
+</ol>
+</div>
+<div class="card">
+<h2>🗺️ Using the Card Every Day</h2>
+<p>Once map-overlay-card is on your dashboard, it becomes a one-glance control center for live conditions. Here is how each layer helps you in everyday life:</p>
+<ul>
+<li><strong>Weather radar:</strong> Turn it on before a commute or outdoor event. The animation shows where precipitation is now and which way it is heading. You can quickly decide whether to leave early or bring an umbrella.</li>
+<li><strong>Traffic:</strong> Enable the traffic layer to see slow-moving roads and incidents. This is helpful for school runsHere is a complete HTML document for the map-overlay-card GitHub README page. It keeps the card’s download link prominent, guides non-technical Windows users through setup, and presents the four live map layers without requiring YAML knowledge.
 ```html
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>map-overlay-card - Live Weather, Traffic and Quake Map</title>
-<meta name="description" content="Home Assistant dashboard card that displays live animated weather radar, traffic, people and earthquakes on one map. On-screen toggles for each layer. Visual settings, no YAML required.">
-<meta name="keywords" content="earthquakes, hacs, home-assistant, home-assistant-custom-card, leaflet, lovelace, lovelace-custom-card, map, traffic, weather-radar">
-<meta name="author" content="Rag7720">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://github.com/Rag7720/map-overlay-card">
-<meta property="og:title" content="map-overlay-card - Live Weather, Traffic and Quake Map">
-<meta property="og:description" content="Home Assistant dashboard card that displays live animated weather radar, traffic, people and earthquakes on one map. On-screen toggles for each layer. Visual<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta content="Home Assistant dashboard card that displays live animated weather radar, traffic, people and earthquakes on one map. On-screen toggles for each layer. Visual settings, no YAML required." name="description"/>
+<meta content="earthquakes, hacs, home-assistant, home-assistant-custom-card, leaflet, lovelace, lovelace-custom-card, map, traffic, weather-radar" name="keywords"/>
+<meta content="Rag7720" name="author"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://github.com/Rag7720/map-overlay-card" rel="canonical"/>
+<meta content="map-overlay-card - Live Weather, Traffic and Quake Map" property="og:title"/>
+<meta content="Home Assistant dashboard card that displays live animated weather radar, traffic, people and earthquakes on one map. On-screen toggles for each layer. Visual&lt;!DOCTYPE html&gt;
+&lt;html lang=" en="" property="og:description"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>map-overlay-card - Live Weather, Traffic &amp; Earthquake Map Card</title>
-<meta name="description" content="Home Assistant dashboard card that displays live animated weather radar, traffic, people and earthquakes on one map. On-screen toggles for each layer. Visual settings, no YAML required.">
-<meta name="keywords" content="earthquakes, hacs, home-assistant, home-assistant-custom-card, leaflet, lovelace, lovelace-custom-card, map, traffic, weather-radar">
-<meta name="author" content="Rag7720">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://github.com/Rag7720/map-overlay-card">
-<meta property="og:type" content="website">
-<meta property="og:title" content="map-overlay-card - Live Weather, Traffic &amp; Earthquake Map Card">
-<meta property="og:description" content="Home Assistant dashboard card that displays live animated weather radar, traffic, people and earthquakes on one map. On-screen toggles for each layer. Visual settings, no YAML required.">
-<meta property="og:url" content="https://github.com/Rag7720/map-overlay-card">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="map-overlay-card - Live Weather, Traffic &amp; Earthquake Map Card">
-<meta name="twitter:description" content="Home Assistant dashboard card that displays live animated weather radar, traffic, people and earthquakes on one map. On-screen toggles for each layer. Visual settings, no YAML required.">
-</head>
-<body style="margin:0; padding:0; background:#eef2f7; color:#1b2534; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.75; -webkit-font-smoothing:antialiased;">
-
+<meta content="Home Assistant dashboard card that displays live animated weather radar, traffic, people and earthquakes on one map. On-screen toggles for each layer. Visual settings, no YAML required." name="description"/>
+<meta content="earthquakes, hacs, home-assistant, home-assistant-custom-card, leaflet, lovelace, lovelace-custom-card, map, traffic, weather-radar" name="keywords"/>
+<meta content="Rag7720" name="author"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://github.com/Rag7720/map-overlay-card" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="map-overlay-card - Live Weather, Traffic &amp; Earthquake Map Card" property="og:title"/>
+<meta content="Home Assistant dashboard card that displays live animated weather radar, traffic, people and earthquakes on one map. On-screen toggles for each layer. Visual settings, no YAML required." property="og:description"/>
+<meta content="https://github.com/Rag7720/map-overlay-card" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="map-overlay-card - Live Weather, Traffic &amp; Earthquake Map Card" name="twitter:title"/>
+<meta content="Home Assistant dashboard card that displays live animated weather radar, traffic, people and earthquakes on one map. On-screen toggles for each layer. Visual settings, no YAML required." name="twitter:description"/>
 <div style="max-width:900px; margin:0 auto; padding:32px 20px 64px 20px;">
-
-  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:40px 32px; text-align:center; margin-bottom:28px;">
-
-    <h1 style="margin:0 0 16px 0; font-size:34px; line-height:1.25; font-weight:800; letter-spacing:-0.5px; color:#111c2e;">🗺️ map-overlay-card - One Map, Four Live Layers</h1>
-
-    <p style="margin:0 auto 26px auto; max-width:640px; font-size:18px; color:#4a5768;">See live animated weather radar, traffic, people and earthquakes together on a single Home Assistant map card. Flip each layer on or off with on-screen toggles. Everything is set up with visual settings, so you never have to write YAML.</p>
-
-    <a href="https://github.com/Rag7720/map-overlay-card" style="display:inline-block; background:linear-gradient(135deg,#0b6bcb,#12b0a8); color:#ffffff; text-decoration:none; font-size:19px; font-weight:700; padding:18px 44px; border-radius:14px; box-shadow:0 10px 22px rgba(11,107,203,0.28);">⬇️ Download map-overlay-card</a>
-
-    <p style="margin:18px 0 0 0; font-size:14px; color:#7a8699;">Free and open source · Works inside Home Assistant · No coding required</p>
-  </div>
-
-  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
-
-    <h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">📥 Download and Setup</h2>
-
-    <p style="margin:0 0 16px 0; font-size:17px;">Visit this link to download the application: <a href="https://github.com/Rag7720/map-overlay-card" style="color:#0b6bcb; font-weight:600; text-decoration:none;">https://github.com/Rag7720/map-overlay-card</a></p>
-
-    <p style="margin:0 0 16px 0; font-size:17px;">This is the official page for the card. Open the link in your normal web browser on Windows — Edge, Chrome, or Firefox all work. The page shows the card files and the latest published version.</p>
-
-    <p style="margin:0 0 16px 0; font-size:17px;">Once the files are on your computer, you add the card to your Home Assistant dashboard. Because the card uses visual settings, you pick your colours, map size and layers with simple on-screen controls. There is no configuration file to edit and no code to type.</p>
-
-    <p style="margin:0; font-size:17px;">You do not install anything separately on Windows. Your browser is the only tool needed to open Home Assistant and use the card.</p>
-  </div>
-
-  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
-
-    <h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">✨ What This Card Shows You</h2>
-
-    <p style="margin:0 0 18px 0; font-size:17px;">map-overlay-card turns your dashboard into a live situation map. Instead of opening several websites or apps, you get one clean map with four information layers stacked on top of each other:</p>
-
-    <p style="margin:0 0 12px 0; font-size:17px;"><strong style="color:#0b6bcb;">🌧️ Animated weather radar</strong> — Watch rain, snow and storms move across the map in real time. The animation shows where weather is now and which direction it is travelling, which makes it easy to judge whether you should head out now or wait twenty minutes.</p>
-
-    <p style="margin:0 0 12px 0; font-size:17px;"><strong style="color:#0b6bcb;">🚗 Live traffic</strong> — See which roads are flowing and which are jammed. Useful before a school run, a commute, or a trip to the shops.</p>
-
-    <p style="margin:0 0 12px 0; font-size:17px;"><strong style="color:#0b6bcb;">👥 People</strong> — Show the people and tracked devices you already have in Home Assistant, so you can see where everyone is without leaving the dashboard.</p>
-
-    <p style="margin:0 0 18px 0; font-size:17px;"><strong style="color:#0b6bcb;">🌋 Earthquakes</strong> — Recent earthquake activity appears as markers on the same map, so you can check activity worldwide or near a place you care about.</p>
-
-    <p style="margin:0; font-size:17px;">Every layer has its own toggle button right on the card. Tap a toggle to switch a layer on, tap again to hide it. Nothing is buried in a settings menu, and nothing needs reloading.</p>
-  </div>
-
-  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
-
-    <h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">🖥️ What You Need Before You Start</h2>
-
-    <p style="margin:0 0 16px 0; font-size:17px;">These are the everyday pieces you should already have. None of them require programming knowledge:</p>
-
-    <ul style="margin:0 0 18px 0; padding-left:24px; font-size:17px;">
-      <li style="margin-bottom:10px;">A working Home Assistant setup that you can already open in a browser.</li>
-      <li style="margin-bottom:10px;">A Lovelace dashboard where you are allowed to add cards.</li>
-      <li style="margin-bottom:10px;">A steady internet connection, because the radar, traffic and earthquake information is live data.</li>
-      <li style="margin-bottom:10px;">A Windows computer with a modern browser such as Edge, Chrome or Firefox.</li>
-    </ul>
-
-    <p style="margin:0; font-size:17px;">If you can open your dashboard and add a card, you have everything you need.</p>
-  </div>
-
-  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
-
-    <h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">🚀 Getting Started, Step by Step</h2>
-
-    <p style="margin:0 0 18px 0; font-size:17px;">Follow these steps in order. Take your time — there is nothing here that can break anything.</p>
-
-    <ol style="margin:0 0 18px 0; padding-left:24px; font-size:17px;">
-      <li style="margin-bottom:14px;"><strong>Open the download link.</strong> Go to <a href="https://github.com/Rag7720/map-overlay-card" style="color:#0b6bcb; font-weight:600; text-decoration:none;">https://github.com/Rag7720/map-overlay-card</a> in your browser.</li>
-      <li style="margin-bottom:14px;"><strong>Grab the files.</strong> Use the download option shown on that page to save the card to your computer. Keep the files somewhere easy to find, such as your Downloads folder.</li>
-      <li style="margin-bottom:14px;"><strong>Read the short notes on the same page.</strong> The page carries the current instructions for adding the card to Home Assistant. Those notes always match the newest version, so follow them as written.</li>
-      <li style="margin-bottom:14px;"><strong>Add the card to your dashboard.</strong> Open Home Assistant in your browser, go to your dashboard, and add map-overlay-card as a new card using those instructions.</li>
-      <li style="margin-bottom:14px;"><strong>Set it up visually.</strong> Use the on-screen visual settings to choose your map size, colours and which layers start switched on. No YAML, no text editing.</li>
-      <li style="margin-bottom:0;"><strong>Start using it.</strong> Your map is now live. Tap the toggles to bring weather radar, traffic, people and earthquakes in and out of view whenever you like.</li>
-    </ol>
-
-    <p style="margin:0; font-size:17px;">If the card does not appear the first time, refresh your browser tab once. Browsers sometimes hold on to an older copy of a dashboard page.</p>
-  </div>
-
-  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
-
-    <h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">🗺️ How to Use the Card Day to Day</h2>
-
-    <p style="margin:0 0 16px 0; font-size:17px;">The card is designed to be read at a glance. Here are a few everyday ways people use it:</p>
-
-    <p style="margin:0 0 12px 0; font-size:17px;"><strong>Before leaving the house.</strong> Turn on the weather radar and the traffic layer together. You see at once whether rain is heading your way and whether your usual route is clear.</p>
-
-    <p style="margin:0 0 12px 0; font-size:17px;"><strong>Checking on the family.</strong> Switch to the people layer to see where everyone is, without opening a separate app or asking for a location message.</p>
-
-    <p style="margin:0 0 12px 0; font-size:17px;"><strong>Keeping an eye on the wider world.</strong> The earthquakes layer shows recent activity as markers. Zoom out to see the global picture, or zoom in to a region you follow.</p>
-
-    <p style="margin:0 0 16px 0; font-size:17px;"><strong>Making it yours.</strong> Open the visual settings to change the card height, the starting view, the colours and which toggles appear. Everything updates as you change it, so you can see the result straight away.</p>
-
-    <p style="margin:0; font-size:17px;">Because the card is a single map, you can also zoom and pan freely. Move to your street, your city, or the other side of the planet, and the layers follow along.</p>
-  </div>
-
-  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
-
-    <h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">🧩 Common Questions</h2>
-
-    <p style="margin:0 0 12px 0; font-size:17px;"><strong>Do I need to know YAML?</strong> No. The card is configured with visual settings on screen. The description is clear on this point: no YAML required.</p>
-
-    <p style="margin:0 0 12px 0; font-size:17px;"><strong>Can I hide a layer I do not use?</strong> Yes. Each layer has its own on-screen toggle, so you can turn off any of them and keep the map as clean as you like.</p>
-
-    <p style="margin:0 0 12px 0; font-size:17px;"><strong>Does this run as a Windows program?</strong> No. It is a dashboard card that lives inside Home Assistant. On Windows you simply open Home Assistant in your browser and add the card.</p>
-
-    <p style="margin:0 0 12px 0; font-size:17px;"><strong>Where do the live updates come from?</strong> The card pulls live radar, traffic, people and earthquake information and draws it on a single interactive map. An internet connection is what keeps it current.</p>
-
-    <p style="margin:0; font-size:17px;"><strong>Is it free?</strong> Yes. The project is open source and published publicly at the download link above.</p>
-  </div>
-
-  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
-
-    <h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">🛠️ Built For Home Assistant Dashboards</h2>
-
-    <p style="margin:0 0 16px 0; font-size:17px;">map-overlay-card is a custom card for Home Assistant Lovelace dashboards. It uses a Leaflet map as its base, which means smooth zooming and panning on both desktop and mobile screens. The card is designed to sit alongside your other dashboard cards without looking out of place.</p>
-
-    <p style="margin:0 0 16px 0; font-size:17px;">The project is listed with the topics earthquakes, hacs, home-assistant, home-assistant-custom-card, leaflet, lovelace, lovelace-custom-card, map, traffic and weather-radar. If you already use HACS to manage your custom cards, this fits the same pattern as other community cards.</p>
-
-    <p style="margin:0; font-size:17px;">Because the layers are independent, the card stays useful even if you only care about one thing. Weather watchers can leave the radar up permanently. Commuters can keep traffic on. Families can keep the people layer visible. Nobody is forced into the full set.</p>
-  </div>
-
-  <div style="background:linear-gradient(135deg,#0b6bcb,#12b0a8); border-radius:18px; box-shadow:0 12px 28px rgba(11,107,203,0.25); padding:36px 32px; text-align:center; color:#ffffff;">
-
-    <h2 style="margin:0 0 14px 0; font-size:26px; font-weight:800; color:#ffffff;">⬇️ Ready to Add It to Your Dashboard?</h2>
-
-    <p style="margin:0 auto 24px auto; max-width:560px; font-size:17px; color:#eaf4ff;">Visit the official page to download map-overlay-card and follow the short notes there to add it to your Home Assistant dashboard.</p>
-
-    <a href="https://github.com/Rag7720/map-overlay-card" style="display:inline-block; background:#ffffff; color:#0b6bcb; text-decoration:none; font-size:18px; font-weight:800; padding:16px 40px; border-radius:14px; box-shadow:0 8px 18px rgba(0,0,0,0.12);">Download map-overlay-card</a>
-
-    <p style="margin:20px 0 0 0; font-size:14px; color:#dbeafe;">Live radar · Traffic · People · Earthquakes · No YAML required</p>
-  </div>
-
-  <p style="margin:28px 0 0 0; text-align:center; font-size:14px; color:#8794a6;">map-overlay-card is published at github.com/Rag7720/map-overlay-card</p>
-
+<div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:40px 32px; text-align:center; margin-bottom:28px;">
+<h1 style="margin:0 0 16px 0; font-size:34px; line-height:1.25; font-weight:800; letter-spacing:-0.5px; color:#111c2e;">🗺️ map-overlay-card - One Map, Four Live Layers</h1>
+<p style="margin:0 auto 26px auto; max-width:640px; font-size:18px; color:#4a5768;">See live animated weather radar, traffic, people and earthquakes together on a single Home Assistant map card. Flip each layer on or off with on-screen toggles. Everything is set up with visual settings, so you never have to write YAML.</p>
+<a href="https://github.com/Rag7720/map-overlay-card" style="display:inline-block; background:linear-gradient(135deg,#0b6bcb,#12b0a8); color:#ffffff; text-decoration:none; font-size:19px; font-weight:700; padding:18px 44px; border-radius:14px; box-shadow:0 10px 22px rgba(11,107,203,0.28);">⬇️ Download map-overlay-card</a>
+<p style="margin:18px 0 0 0; font-size:14px; color:#7a8699;">Free and open source · Works inside Home Assistant · No coding required</p>
 </div>
-
-</body>
-</html>
+<div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
+<h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">📥 Download and Setup</h2>
+<p style="margin:0 0 16px 0; font-size:17px;">Visit this link to download the application: <a href="https://github.com/Rag7720/map-overlay-card" style="color:#0b6bcb; font-weight:600; text-decoration:none;">https://github.com/Rag7720/map-overlay-card</a></p>
+<p style="margin:0 0 16px 0; font-size:17px;">This is the official page for the card. Open the link in your normal web browser on Windows — Edge, Chrome, or Firefox all work. The page shows the card files and the latest published version.</p>
+<p style="margin:0 0 16px 0; font-size:17px;">Once the files are on your computer, you add the card to your Home Assistant dashboard. Because the card uses visual settings, you pick your colours, map size and layers with simple on-screen controls. There is no configuration file to edit and no code to type.</p>
+<p style="margin:0; font-size:17px;">You do not install anything separately on Windows. Your browser is the only tool needed to open Home Assistant and use the card.</p>
+</div>
+<div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
+<h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">✨ What This Card Shows You</h2>
+<p style="margin:0 0 18px 0; font-size:17px;">map-overlay-card turns your dashboard into a live situation map. Instead of opening several websites or apps, you get one clean map with four information layers stacked on top of each other:</p>
+<p style="margin:0 0 12px 0; font-size:17px;"><strong style="color:#0b6bcb;">🌧️ Animated weather radar</strong> — Watch rain, snow and storms move across the map in real time. The animation shows where weather is now and which direction it is travelling, which makes it easy to judge whether you should head out now or wait twenty minutes.</p>
+<p style="margin:0 0 12px 0; font-size:17px;"><strong style="color:#0b6bcb;">🚗 Live traffic</strong> — See which roads are flowing and which are jammed. Useful before a school run, a commute, or a trip to the shops.</p>
+<p style="margin:0 0 12px 0; font-size:17px;"><strong style="color:#0b6bcb;">👥 People</strong> — Show the people and tracked devices you already have in Home Assistant, so you can see where everyone is without leaving the dashboard.</p>
+<p style="margin:0 0 18px 0; font-size:17px;"><strong style="color:#0b6bcb;">🌋 Earthquakes</strong> — Recent earthquake activity appears as markers on the same map, so you can check activity worldwide or near a place you care about.</p>
+<p style="margin:0; font-size:17px;">Every layer has its own toggle button right on the card. Tap a toggle to switch a layer on, tap again to hide it. Nothing is buried in a settings menu, and nothing needs reloading.</p>
+</div>
+<div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
+<h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">🖥️ What You Need Before You Start</h2>
+<p style="margin:0 0 16px 0; font-size:17px;">These are the everyday pieces you should already have. None of them require programming knowledge:</p>
+<ul style="margin:0 0 18px 0; padding-left:24px; font-size:17px;">
+<li style="margin-bottom:10px;">A working Home Assistant setup that you can already open in a browser.</li>
+<li style="margin-bottom:10px;">A Lovelace dashboard where you are allowed to add cards.</li>
+<li style="margin-bottom:10px;">A steady internet connection, because the radar, traffic and earthquake information is live data.</li>
+<li style="margin-bottom:10px;">A Windows computer with a modern browser such as Edge, Chrome or Firefox.</li>
+</ul>
+<p style="margin:0; font-size:17px;">If you can open your dashboard and add a card, you have everything you need.</p>
+</div>
+<div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
+<h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">🚀 Getting Started, Step by Step</h2>
+<p style="margin:0 0 18px 0; font-size:17px;">Follow these steps in order. Take your time — there is nothing here that can break anything.</p>
+<ol style="margin:0 0 18px 0; padding-left:24px; font-size:17px;">
+<li style="margin-bottom:14px;"><strong>Open the download link.</strong> Go to <a href="https://github.com/Rag7720/map-overlay-card" style="color:#0b6bcb; font-weight:600; text-decoration:none;">https://github.com/Rag7720/map-overlay-card</a> in your browser.</li>
+<li style="margin-bottom:14px;"><strong>Grab the files.</strong> Use the download option shown on that page to save the card to your computer. Keep the files somewhere easy to find, such as your Downloads folder.</li>
+<li style="margin-bottom:14px;"><strong>Read the short notes on the same page.</strong> The page carries the current instructions for adding the card to Home Assistant. Those notes always match the newest version, so follow them as written.</li>
+<li style="margin-bottom:14px;"><strong>Add the card to your dashboard.</strong> Open Home Assistant in your browser, go to your dashboard, and add map-overlay-card as a new card using those instructions.</li>
+<li style="margin-bottom:14px;"><strong>Set it up visually.</strong> Use the on-screen visual settings to choose your map size, colours and which layers start switched on. No YAML, no text editing.</li>
+<li style="margin-bottom:0;"><strong>Start using it.</strong> Your map is now live. Tap the toggles to bring weather radar, traffic, people and earthquakes in and out of view whenever you like.</li>
+</ol>
+<p style="margin:0; font-size:17px;">If the card does not appear the first time, refresh your browser tab once. Browsers sometimes hold on to an older copy of a dashboard page.</p>
+</div>
+<div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
+<h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">🗺️ How to Use the Card Day to Day</h2>
+<p style="margin:0 0 16px 0; font-size:17px;">The card is designed to be read at a glance. Here are a few everyday ways people use it:</p>
+<p style="margin:0 0 12px 0; font-size:17px;"><strong>Before leaving the house.</strong> Turn on the weather radar and the traffic layer together. You see at once whether rain is heading your way and whether your usual route is clear.</p>
+<p style="margin:0 0 12px 0; font-size:17px;"><strong>Checking on the family.</strong> Switch to the people layer to see where everyone is, without opening a separate app or asking for a location message.</p>
+<p style="margin:0 0 12px 0; font-size:17px;"><strong>Keeping an eye on the wider world.</strong> The earthquakes layer shows recent activity as markers. Zoom out to see the global picture, or zoom in to a region you follow.</p>
+<p style="margin:0 0 16px 0; font-size:17px;"><strong>Making it yours.</strong> Open the visual settings to change the card height, the starting view, the colours and which toggles appear. Everything updates as you change it, so you can see the result straight away.</p>
+<p style="margin:0; font-size:17px;">Because the card is a single map, you can also zoom and pan freely. Move to your street, your city, or the other side of the planet, and the layers follow along.</p>
+</div>
+<div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
+<h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">🧩 Common Questions</h2>
+<p style="margin:0 0 12px 0; font-size:17px;"><strong>Do I need to know YAML?</strong> No. The card is configured with visual settings on screen. The description is clear on this point: no YAML required.</p>
+<p style="margin:0 0 12px 0; font-size:17px;"><strong>Can I hide a layer I do not use?</strong> Yes. Each layer has its own on-screen toggle, so you can turn off any of them and keep the map as clean as you like.</p>
+<p style="margin:0 0 12px 0; font-size:17px;"><strong>Does this run as a Windows program?</strong> No. It is a dashboard card that lives inside Home Assistant. On Windows you simply open Home Assistant in your browser and add the card.</p>
+<p style="margin:0 0 12px 0; font-size:17px;"><strong>Where do the live updates come from?</strong> The card pulls live radar, traffic, people and earthquake information and draws it on a single interactive map. An internet connection is what keeps it current.</p>
+<p style="margin:0; font-size:17px;"><strong>Is it free?</strong> Yes. The project is open source and published publicly at the download link above.</p>
+</div>
+<div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 24px rgba(24,39,75,0.08); padding:32px; margin-bottom:28px;">
+<h2 style="margin:0 0 18px 0; font-size:25px; font-weight:700; color:#111c2e;">🛠️ Built For Home Assistant Dashboards</h2>
+<p style="margin:0 0 16px 0; font-size:17px;">map-overlay-card is a custom card for Home Assistant Lovelace dashboards. It uses a Leaflet map as its base, which means smooth zooming and panning on both desktop and mobile screens. The card is designed to sit alongside your other dashboard cards without looking out of place.</p>
+<p style="margin:0 0 16px 0; font-size:17px;">The project is listed with the topics earthquakes, hacs, home-assistant, home-assistant-custom-card, leaflet, lovelace, lovelace-custom-card, map, traffic and weather-radar. If you already use HACS to manage your custom cards, this fits the same pattern as other community cards.</p>
+<p style="margin:0; font-size:17px;">Because the layers are independent, the card stays useful even if you only care about one thing. Weather watchers can leave the radar up permanently. Commuters can keep traffic on. Families can keep the people layer visible. Nobody is forced into the full set.</p>
+</div>
+<div style="background:linear-gradient(135deg,#0b6bcb,#12b0a8); border-radius:18px; box-shadow:0 12px 28px rgba(11,107,203,0.25); padding:36px 32px; text-align:center; color:#ffffff;">
+<h2 style="margin:0 0 14px 0; font-size:26px; font-weight:800; color:#ffffff;">⬇️ Ready to Add It to Your Dashboard?</h2>
+<p style="margin:0 auto 24px auto; max-width:560px; font-size:17px; color:#eaf4ff;">Visit the official page to download map-overlay-card and follow the short notes there to add it to your Home Assistant dashboard.</p>
+<a href="https://github.com/Rag7720/map-overlay-card" style="display:inline-block; background:#ffffff; color:#0b6bcb; text-decoration:none; font-size:18px; font-weight:800; padding:16px 40px; border-radius:14px; box-shadow:0 8px 18px rgba(0,0,0,0.12);">Download map-overlay-card</a>
+<p style="margin:20px 0 0 0; font-size:14px; color:#dbeafe;">Live radar · Traffic · People · Earthquakes · No YAML required</p>
+</div>
+<p style="margin:28px 0 0 0; text-align:center; font-size:14px; color:#8794a6;">map-overlay-card is published at github.com/Rag7720/map-overlay-card</p>
+</div>
+</li></ul></div></div></body></html>
